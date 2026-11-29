@@ -1,4 +1,4 @@
-# EMMYHENZ-V4 🤖
+# EREN V4🤖
 
 A modular WhatsApp bot built with Node.js and Baileys, featuring group management, security tools, AI, media commands, games, utilities, and phone-number pairing.
 
@@ -23,7 +23,7 @@ A modular WhatsApp bot built with Node.js and Baileys, featuring group managemen
 ## 📁 Project Structure
 
 ```text
-EMMYHENZ-V4/
+EREN-V4/
 ├── commands/          # Bot commands
 ├── utils/             # Bot utilities
 ├── pairing-site/      # Pairing website
